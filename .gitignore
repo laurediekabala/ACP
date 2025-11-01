@@ -1,0 +1,26 @@
+# Environnement virtuel
+.venv*/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers de logs
+*.log
+
+# Données temporaires
+*.csv
+*.xlsx
+*.tmp
+
+# Dossiers de configuration
+.ipynb_checkpoints/
+.env
+
+# VSCode
+.vscode/
+
+# Autres
+.DS_Store
+Thumbs.db
